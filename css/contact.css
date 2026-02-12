@@ -1,0 +1,38 @@
+.contact-hero {
+  padding: 160px 60px 60px;
+  text-align: center;
+}
+
+
+/* -------------------- CONTACT PAGE -------------------- */
+.contact-page {
+  padding: 60px;
+}
+
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  background: #111;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.contact-info span {
+  color: #00f0ff;
+}
+
+.socials a {
+  display: inline-block;
+  margin-right: 15px;
+  color: #00f0ff;
+  text-decoration: none;
+}

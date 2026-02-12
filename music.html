@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DJ Nightwave | Music</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/music.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">DJ Nightwave</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="music.html" class="active">Music</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- MUSIC HERO -->
+  <section class="music-hero">
+    <h1>Music</h1>
+    <p>Listen to my latest mixes and releases</p>
+  </section>
+
+
+
+
+
+
+  <section class="trending-section">
+
+    <!-- <div class="album-marquee">
+      <div class="album-track" id="album-track"></div>
+    </div> -->
+  <div class="trending-header">
+    <div class="title-wrap">
+      <span class="live-tag">LIVE CHARTS</span>
+      <h2>POPULAR TRACKS</h2>
+    </div>
+    <p>The most streamed anthems across the globe this week.</p>
+  </div>
+  
+  <div class="marquee-stage">
+
+    <div class="album-marquee">
+      <div class="album-track" id="album-track"></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="featured-set">
+  <div class="video-container">
+  <iframe 
+    src="https://www.youtube.com/embed/4xDzrJKXOOY?modestbranding=1&rel=0" 
+    title="DJ Nightwave Live" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+  <div class="featured-content">
+    <span class="badge">LATEST LIVE SET</span>
+    <h2>Midnight Ritual Vol. 4</h2>
+    <p>A 2-hour journey through melodic techno and industrial rhythms, recorded live at The Void, Berlin. This set explores the darker side of the Nightwave sound.</p>
+    <div class="set-meta">
+      <span>Duration: 124 min</span>
+      <span>|</span>
+      <span>Recorded: Oct 2025</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+  <!-- LATEST RELEASES    -->
+
+  <section class="latest-releases-wrapper">
+  <div class="releases-intro">
+    <div class="header-left">
+      <span class="neon-tag">NEW DROPS</span>
+      <h2>LATEST RELEASES</h2>
+      <a href="#" class="view-all-btn">VIEW ALL DISCOGRAPHY</a>
+    </div>
+    <div class="header-right">
+      <p>Exclusive tracks and remixes. Every beat crafted for the late-night collective.</p>
+    </div>
+  </div>
+
+  <div class="stacking-container">
+    <div class="sticky-panel panel-1">
+      <div class="release-card">
+        <div class="img-box"><img src="assets/images/albumb1.jpg" alt="Track 1"></div>
+        <div class="meta"><span>01</span><h4>BUTTERFLIES</h4></div>
+      </div>
+      <div class="release-card">
+        <div class="img-box"><img src="assets/images/albumb2.jpg" alt="Track 2"></div>
+        <div class="meta"><span>02</span><h4>ORIGO</h4></div>
+      </div>
+    </div>
+
+    <div class="sticky-panel panel-2">
+      <div class="release-card">
+        <div class="img-box"><img src="assets/images/albumb3.jpg" alt="Track 3"></div>
+        <div class="meta"><span>03</span><h4>NEON NIGHTS</h4></div>
+      </div>
+      <div class="release-card">
+        <div class="img-box"><img src="assets/images/albumb4.jpg" alt="Track 4"></div>
+        <div class="meta"><span>04</span><h4>VOID WALKER</h4></div>
+      </div>
+    </div>
+
+    <div class="sticky-panel panel-3">
+      <div class="release-card">
+        <div class="img-box"><img src="assets/images/albumb5.jpg" alt="Track 5"></div>
+        <div class="meta"><span>05</span><h4>CYBER PULSE</h4></div>
+      </div>
+      <div class="release-card">
+        <div class="img-box"><img src="assets/images/albumb6.jpg" alt="Track 6"></div>
+        <div class="meta"><span>06</span><h4>STARDUST</h4></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 
+FEATURED TRACKS -->
+<section class="featured-tracks">
+  <div class="tracks-container">
+    
+    <div class="tracks-header">
+      <h2>FEATURED TUNES</h2>
+      <div class="live-indicator">
+        <span class="pulse-dot"></span> NOW TRENDING
+      </div>
+    </div>
+
+    <div class="track-list">
+      <div class="track-row" onclick="playTrack('midnight')">
+        <div class="track-number">01</div>
+        <div class="track-main">
+               <div class="play-btn">▶</div>
+          <div class="track-details">
+            <span class="track-name">Midnight Pulse</span>
+            <span class="track-artist">Nightwave • Original Mix</span>
+          </div>
+        </div>
+        <div class="track-waveform">
+          <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        </div>
+        <div class="track-meta">
+          <span class="tag">TECHNO</span>
+          <span class="duration">06:24</span>
+        </div>
+      </div>
+
+      <div class="track-row" onclick="playTrack('neon')">
+        <div class="track-number">02</div>
+        <div class="track-main">
+          <div class="play-btn">▶</div>
+          <div class="track-details">
+            <span class="track-name">Neon Dreams</span>
+            <span class="track-artist">Nightwave • Radio Edit</span>
+          </div>
+        </div>
+        <div class="track-waveform">
+          <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        </div>
+        <div class="track-meta">
+          <span class="tag">SYNTH</span>
+          <span class="duration">04:15</span>
+        </div>
+      </div>
+
+      </div>
+  </div>
+</section>
+
+
+
+  <!-- MUSIC EMBED -->
+<div class="streaming-container">
+    <div class="streaming-header">
+      <span class="glitch-text">STREAM NIGHTWAVE</span>
+      <h2>Choose Your Frequency</h2>
+      <p>From high-energy festivals to late-night study sessions.</p>
+    </div>
+
+    <div class="genre-selector">
+      <button class="genre-btn active" onclick="switchPlaylist('edm')">
+        <span class="dot"></span> EDM & TECHNO
+      </button>
+      <button class="genre-btn" onclick="switchPlaylist('singing')">
+        <span class="dot"></span> VOCAL & ACOUSTIC
+      </button>
+      <button class="genre-btn" onclick="switchPlaylist('lofi')">
+        <span class="dot"></span> LO-FI BEATS
+      </button>
+    </div>
+
+    <div class="music-embed">
+      <iframe
+        id="spotify-player"
+        src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0XUsuxWHRQd" 
+        width="100%"
+        height="450"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </div>
+    
+    <div class="streaming-links">
+      <p>Also available on:</p>
+      <div class="platform-icons">
+        <a href="#">Apple Music</a>
+        <a href="#">SoundCloud</a>
+        <a href="#">YouTube Music</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-strip">
+    <h2>Want these vibes at your event?</h2>
+    <a href="contact.html" class="btn-primary">Book Nightwave</a>
+  </section>
+
+  <!-- MOBILE FIXED FOOTER -->
+  <div class="mobile-footer">
+    <a href="contact.html">Book Now</a>
+  </div>
+
+  <!-- MAIN JS -->
+  <script src="js/script.js"></script>
+  <script src="js/music.js"></script>
+</body>
+</html>

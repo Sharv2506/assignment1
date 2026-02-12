@@ -1,0 +1,692 @@
+/* -------------------- MUSIC PAGE -------------------- */
+.music-hero {    
+  padding: 160px 60px 60px;
+  text-align: center;
+}
+
+/* Update your music-hero h1 */
+.music-hero h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 5rem;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 
+    3px 3px 0px #ff6ec4, 
+    -3px -3px 0px #42e695;
+  letter-spacing: 10px;
+  animation: titleGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+  from { text-shadow: 3px 3px 0px #ff6ec4, -3px -3px 0px #42e695; }
+  to { text-shadow: 5px 5px 20px #ff6ec4, -5px -5px 20px #42e695; }
+}
+
+.music-page {
+  padding: 40px 60px;
+}
+
+/* STREAMING HUB STYLING */
+.streaming-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.streaming-header h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  background: linear-gradient(to right, #fff, #7873f5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Genre Buttons */
+.genre-selector {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.genre-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(120, 115, 245, 0.3);
+  padding: 12px 25px;
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.8rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.genre-btn .dot {
+  height: 8px;
+  width: 8px;
+  background: #7873f5;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.genre-btn:hover, .genre-btn.active {
+  background: rgba(120, 115, 245, 0.2);
+  border-color: #7873f5;
+  box-shadow: 0 0 15px rgba(120, 115, 245, 0.4);
+  transform: translateY(-3px);
+}
+
+/* Embed Box Enhancement */
+.music-embed {
+  background: #000;
+  border-radius: 20px;
+  padding: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+/* Extra Links */
+.streaming-links {
+  margin-top: 30px;
+  color: #666;
+}
+
+.platform-icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+.platform-icons a {
+  color: #42e695;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.platform-icons a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #42e695;
+}
+
+/* .music-embed {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px;
+  background: rgba(120, 115, 245, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(120, 115, 245, 0.4), inset 0 0 15px rgba(255, 110, 196, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+} */
+
+.music-embed iframe {
+  border-radius: 12px;
+  display: block;
+}
+
+/* FEATURED SET SECTION */
+.featured-set {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  padding: 80px 60px;
+  align-items: center;
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+  height: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(0,0,0,0.5);
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+}
+
+.badge {
+  background: #7873f5;
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+.featured-content h2 {
+  font-size: 3rem;
+  margin: 20px 0;
+  font-family: 'Orbitron', sans-serif;
+}
+
+
+
+/* Responsive for Tablet/Mobile */
+@media (max-width: 900px) {
+  .featured-set { grid-template-columns: 1fr; }
+  .vibe-stats { flex-direction: column; gap: 30px; }
+}
+
+
+/* -------------------- Album Marquee -------------------- */
+
+/* Container for the whole section */
+.trending-section {
+  position: relative;
+  padding: 100px 0;
+  background-color: #050505;
+  /* THE GRID: Creates a subtle digital floor look */
+  background-image: 
+    linear-gradient(rgba(120, 115, 245, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 115, 245, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+  overflow: hidden;
+}
+
+/* THE NEON AURORA: A moving glow behind the marquee */
+.trending-section::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60vw;
+  height: 40vw;
+  background: radial-gradient(circle, rgba(120, 115, 245, 0.15) 0%, rgba(255, 110, 196, 0.05) 50%, transparent 70%);
+  transform: translate(-50%, -50%);
+  filter: blur(80px);
+  z-index: 0;
+  animation: auroraMove 10s ease-in-out infinite alternate;
+}
+
+/* THE STAGE: A spotlight effect exactly where the albums are */
+.marquee-stage {
+  position: relative;
+  z-index: 1;
+  padding: 60px 0;
+  /* Creates a "floor" reflection */
+  background: linear-gradient(to bottom, 
+    transparent, 
+    rgba(120, 115, 245, 0.03) 50%, 
+    transparent
+  );
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Animation for the background glow */
+@keyframes auroraMove {
+  0% { transform: translate(-50%, -50%) scale(1); }
+  100% { transform: translate(-45%, -55%) scale(1.2); }
+}
+
+
+
+.live-tag {
+  color: #ff6ec4;
+  font-family: 'Orbitron';
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  display: block;
+  margin-bottom: 10px;
+}
+.trending-header {
+  position: relative;
+  z-index: 2;
+  padding: 0 60px;
+  margin-bottom: 60px;
+  text-align: center; /* Centering for a more "Epic" feel */
+}
+
+.trending-header h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 4rem;
+  font-weight: 900;
+  letter-spacing: -2px;
+  background: linear-gradient(to bottom, #fff 40%, #777);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+.trending-header p {
+  color: #42e695; /* Neon Green */
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* The "Stage" creates a glowing floor effect under the marquee */
+.marquee-stage {
+  position: relative;
+  padding: 40px 0;
+  background: radial-gradient(50% 50% at 50% 50%, rgba(120, 115, 245, 0.1) 0%, transparent 100%);
+}
+
+/* Adding "Stream Badges" to your dynamic cards via JS or CSS */
+.album-card {
+  position: relative;
+}
+
+/* This adds a small "1M+" tag to the corner of every album card */
+.album-card::before {
+  /* content: '1M+ STREAMS'; */
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  color: #42e695;
+  font-size: 0.6rem;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  z-index: 5;
+  border: 1px solid rgba(66, 230, 149, 0.3);
+  pointer-events: none;
+}
+
+
+.album-marquee {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  margin: 60px 0;
+  padding: 30px 0; /* Increased padding for text clearance */
+  border-radius: 1rem;
+  background: linear-gradient(270deg, #ff6ec4, #7873f5, #42e695, #ff6ec4);
+  background-size: 800% 800%;
+  animation: gradientAnimation 20s ease infinite;
+}
+
+/* Scroll shadow hints */
+.album-marquee::before,
+.album-marquee::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+.album-marquee::before { left: 0; background: linear-gradient(to right, rgba(17,17,17,0.8), transparent); }
+.album-marquee::after { right: 0; background: linear-gradient(to left, rgba(17,17,17,0.8), transparent); }
+
+.album-track {
+  display: flex;
+  width: max-content;
+  animation: scrollAlbums 30s linear infinite;
+  gap: 25px;
+  padding: 0 20px;
+}
+
+.album-marquee:hover .album-track {
+  animation-play-state: paused;
+}
+
+
+
+/* -------------------- Updated Album Card -------------------- */
+.album-card {
+  flex: 0 0 200px; /* Fixed width for consistency */
+  background: rgba(255, 255, 255, 0.1); /* Slight glass effect */
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  backdrop-filter: blur(10px);
+}
+
+/* Image Container for Play Button Overlay */
+.image-container {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Play Button Styling */
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  width: 60px; /* Slightly larger for better visibility */
+  height: 60px;
+  background: rgba(255, 255, 255, 0.048);
+  border: none;
+  border-radius: 50%;
+  color: #FFFFFF !important; /* Force white color */
+  font-size: 24px; /* Larger icon */
+  cursor: pointer;
+  opacity: 0;
+  transition: all 0.3s ease;
+  
+  /* The Fix: Flex Centering */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Nudge the triangle to the right to look optically centered */
+  padding-left: 4px; 
+  
+  box-shadow: 0 0 20px rgba(120, 115, 245, 0.6);
+  z-index: 10;
+}
+
+/* Ensure the symbol inside is visible */
+.play-btn span, .play-btn i {
+  display: block;
+  line-height: 1;
+}
+
+.album-card:hover .play-btn {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.album-card:hover .image-container img {
+  transform: scale(1.1);
+  filter: brightness(0.7);
+}
+
+/* Text Info Area */
+.card-info {
+  margin-top: 12px;
+  padding: 0 5px;
+}
+
+.card-info h4 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.95rem;
+  margin: 0;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-info p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  margin: 4px 0 0;
+  color: #42e695; /* Neon highlight color */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Hover Glow Effect */
+.album-card:hover {
+  transform: translateY(-10px);
+  border-color: #ff6ec4;
+  box-shadow: 0 0 20px rgba(255, 110, 196, 0.4);
+}
+
+/* Animations */
+@keyframes scrollAlbums {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+
+
+/* shifted css  */
+
+
+
+
+.latest-releases-wrapper {
+  background: #0a0a0a; /* Deep DJ Black */
+  color: #fff;
+  padding: 100px 60px;
+}
+
+.releases-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 80px;
+}
+
+.neon-tag {
+  color: #42e695;
+  letter-spacing: 5px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.releases-intro h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 5rem;
+  margin: 10px 0;
+  -webkit-text-stroke: 1px #fff;
+  color: transparent;
+}
+
+.view-all-btn {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 2px solid #7873f5;
+  padding-bottom: 5px;
+  font-weight: bold;
+}
+
+/* Stacking Container */
+.stacking-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sticky-panel {
+  position: sticky;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 50px;
+  height: 70vh;
+  margin-bottom: 10vh; /* This creates the gap between stacks */
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.03); /* Glass look */
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 -20px 50px rgba(0,0,0,0.8);
+}
+
+/* Offsetting each panel slightly for the "stack" look */
+.panel-1 { top: 100px; z-index: 1; transform: scale(0.95); }
+.panel-2 { top: 130px; z-index: 2; transform: scale(0.98); }
+.panel-3 { top: 160px; z-index: 3; }
+
+/* The Release Card */
+.release-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #111;
+}
+
+.img-box {
+  width: 100%;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s transform ease;
+}
+
+.release-card:hover .img-box img {
+  transform: scale(1.1);
+  filter: brightness(0.6);
+}
+
+.meta {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meta span { color: #7873f5; font-family: 'Orbitron'; }
+.meta h4 { font-family: 'Inter'; font-weight: 800; margin: 0; }
+
+/* -------------------- TRACK GRID -------------------- */
+.featured-tracks {
+  padding: 100px 60px;
+  background: #050505;
+}
+
+.tracks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 20px;
+}
+
+.tracks-header h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  letter-spacing: 5px;
+}
+
+/* Track Row Styling */
+.track-row {
+  display: flex;
+  align-items: center;
+  padding: 25px;
+  margin-bottom: 15px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.track-row:hover {
+  background: rgba(120, 115, 245, 0.1);
+  border-color: #7873f5;
+  transform: translateX(10px);
+}
+
+.track-number {
+  font-family: 'Orbitron';
+  color: #444;
+  margin-right: 30px;
+}
+
+.track-main {
+  display: flex;
+  align-items: center;
+  flex: 2;
+}
+
+.play-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #7873f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  color: #7873f5;
+  transition: 0.3s;
+}
+
+.track-row:hover .play-btn {
+  background: #7873f5;
+  color: #fff;
+}
+
+.track-name {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.track-artist {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* Waveform Animation */
+.track-waveform {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 30px;
+  flex: 1;
+  opacity: 0.3;
+}
+
+.bar {
+  width: 3px;
+  background: #7873f5;
+  height: 20%;
+}
+
+.track-row:hover .bar {
+  animation: wave 1s ease-in-out infinite alternate;
+}
+
+@keyframes wave {
+  from { height: 20%; }
+  to { height: 100%; }
+}
+
+/* Staggered bars for realism */
+.bar:nth-child(2) { animation-delay: 0.2s; }
+.bar:nth-child(3) { animation-delay: 0.4s; }
+.bar:nth-child(4) { animation-delay: 0.1s; }
+
+.track-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.tag {
+  background: rgba(255,255,255,0.05);
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+
