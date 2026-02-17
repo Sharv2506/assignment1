@@ -211,7 +211,7 @@
 .marquee-stage {
   position: relative;
   z-index: 1;
-  padding: 60px 0;
+  padding: 10px 0;
   /* Creates a "floor" reflection */
   background: linear-gradient(to bottom, 
     transparent, 
